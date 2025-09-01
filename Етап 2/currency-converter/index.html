@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Конвертер валют</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Конвертер валют</h1>
+
+        <div class="converter">
+            <input type="number" id="amount" placeholder="Сума">
+
+            <select id="fromCurrency">
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="UAH">UAH</option>
+            </select>
+
+            <select id="toCurrency">
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="UAH">UAH</option>
+            </select>
+
+            <button id="convertBtn">Конвертувати</button>
+        </div>
+
+        <h2>Результат: <span id="result">0</span></h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
